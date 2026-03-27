@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sobre — Lucas Marques</title>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="estilo.css" />
+  <style>
+ 
+    /* APRESENTAÇÃO */
+    .sobre-grid {
+      display: flex;
+      gap: 4rem;
+      padding: 4rem;
+      align-items: flex-start;
+    }
+ 
+    .sobre-foto img {
+      width: 240px;
+      height: 240px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 2px solid #2e2e2e;
+    }
+ 
+    .sobre-texto h2 {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 2.5rem;
+      letter-spacing: 2px;
+      margin-bottom: 1rem;
+    }
+ 
+    .sobre-texto h2 span { color: var(--vermelho); }
+ 
+    .sobre-texto p {
+      color: var(--texto-suave);
+      font-size: 1rem;
+      line-height: 1.9;
+      margin-bottom: 1rem;
+    }
+ 
+    .sobre-texto p strong { color: var(--branco); font-weight: 500; }
+ 
+    /* EXPERIÊNCIA */
+    .secao {
+      padding: 4rem;
+    }
+ 
+    .secao.cinza { background: var(--cinza); }
+ 
+    .secao h2 {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 2.5rem;
+      letter-spacing: 2px;
+      margin-bottom: 2rem;
+    }
+ 
+    .secao h2 span { color: var(--vermelho); }
+ 
+    .timeline {
+      display: flex;
+      flex-direction: column;
+      gap: 1.2rem;
+    }
+ 
+    .timeline-item {
+      display: flex;
+      gap: 1.5rem;
+      align-items: flex-start;
+      padding: 1.5rem;
+      background: var(--preto);
+      border-left: 3px solid var(--vermelho);
+    }
+ 
+    .timeline-logo {
+      width: 52px;
+      height: 52px;
+      border-radius: 8px;
+      background: #2e2e2e;
+      flex-shrink: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.3rem;
+      overflow: hidden;
+    }
+ 
+    .timeline-logo img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+    }
+ 
+    .timeline-info strong {
+      display: block;
+      font-size: 1rem;
+      font-weight: 500;
+      margin-bottom: 0.2rem;
+    }
+ 
+    .timeline-info .empresa {
+      font-size: 0.85rem;
+      color: var(--vermelho);
+      display: block;
+      margin-bottom: 0.2rem;
+    }
+ 
+    .timeline-info .periodo {
+      font-size: 0.75rem;
+      color: var(--texto-suave);
+      display: block;
+      margin-bottom: 0.5rem;
+    }
+ 
+    .timeline-info p {
+      font-size: 0.9rem;
+      color: var(--texto-suave);
+      line-height: 1.7;
+    }
+ 
+    /* CURSOS */
+    .cursos-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1rem;
+    }
+ 
+    .curso-card {
+      display: flex;
+      gap: 1rem;
+      align-items: center;
+      padding: 1.2rem;
+      background: var(--preto);
+      border: 1px solid #2e2e2e;
+    }
+ 
+    .curso-logo {
+      width: 44px;
+      height: 44px;
+      border-radius: 6px;
+      background: #2e2e2e;
+      flex-shrink: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.1rem;
+      overflow: hidden;
+    }
+ 
+    .curso-logo img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+    }
+ 
+    .curso-info strong {
+      display: block;
+      font-size: 0.9rem;
+      font-weight: 500;
+      margin-bottom: 0.2rem;
+    }
+ 
+    .curso-info span {
+      font-size: 0.8rem;
+      color: var(--texto-suave);
+    }
+ 
+    /* HABILIDADES */
+    .skills-lista {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+      max-width: 600px;
+    }
+ 
+    .skill-item strong {
+      display: block;
+      font-size: 0.9rem;
+      font-weight: 500;
+      margin-bottom: 0.4rem;
+    }
+ 
+    .barra-fundo {
+      height: 3px;
+      background: #2e2e2e;
+      margin-bottom: 0.3rem;
+    }
+ 
+    .barra { height: 100%; background: var(--vermelho); }
+ 
+    .skill-item span {
+      font-size: 0.75rem;
+      color: var(--texto-suave);
+    }
+ 
+  </style>
+</head>
+<body>
+ 
+  <nav>
+    <div class="logo">L<span>.</span>MARQUES</div>
+    <ul>
+      <li><a href="index.html">Início</a></li>
+      <li><a href="sobre.html" class="ativo">Sobre</a></li>
+      <li><a href="meu_universo.html">Meu Universo</a></li>
+      <li><a href="novidades.html">Novidades</a></li>
+      <li><a href="contato.html">Contato</a></li>
+    </ul>
+  </nav>
+ 
+  <div class="pagina-titulo">
+    <span class="tag">Conheça um pouco mais</span>
+    <h1>SOBRE MIM</h1>
+  </div>
+ 
+  <!-- APRESENTAÇÃO -->
+  <section class="sobre-grid">
+    <div class="sobre-foto">
+      <img src="imagens/foto_pessoal.jpg" alt="Lucas Marques" />
+    </div>
+    <div class="sobre-texto">
+      <h2>OLÁ, EU SOU O <span>LUCAS</span></h2>
+      <p>
+        Tenho 22 anos, sou carioca e estou no <strong>7º semestre de Ciência da Computação</strong>
+        na Universidade Veiga de Almeida (UVA), no Rio de Janeiro.
+      </p>
+      <p>
+        Atualmente trabalho como <strong>Estagiário de T.I na Petrobras</strong>, onde coloco em prática
+        os conhecimentos de tecnologia e dados que venho desenvolvendo ao longo da graduação.
+      </p>
+      <p>
+        Fora do trabalho, sou apaixonado por <strong>produção musical</strong> e torcedor fiel do
+        <strong>Flamengo</strong> 🔴⚫ — acredito que trabalho em equipe é o que faz a diferença de verdade.
+      </p>
+    </div>
+  </section>
+ 
+  <!-- EXPERIÊNCIA & FORMAÇÃO -->
+  <section class="secao cinza">
+    <h2>EXPERIÊNCIA <span>&</span> FORMAÇÃO</h2>
+    <div class="timeline">
+ 
+      <div class="timeline-item">
+        <div class="timeline-logo">
+          <img src="imagens/pb_logo.png" alt="Petrobras" />
+        </div>
+        <div class="timeline-info">
+          <strong>Estagiário de Tecnologia da Informação</strong>
+          <span class="empresa">Petrobras</span>
+          <span class="periodo">2024 — Atualmente · Rio de Janeiro, RJ</span>
+          <p>Atuação na área de T.I, aplicando conhecimentos em tecnologia, dados e suporte a sistemas internos.</p>
+        </div>
+      </div>
+ 
+      <div class="timeline-item">
+        <div class="timeline-logo">
+          <img src="imagens/uva_logo.png" alt="UVA" />
+        </div>
+        <div class="timeline-info">
+          <strong>Bacharelado em Ciência da Computação</strong>
+          <span class="empresa">Universidade Veiga de Almeida (UVA)</span>
+          <span class="periodo">2022 — 2025 · cursando 7º semestre · Rio de Janeiro, RJ</span>
+          <p>Formação com foco em programação, estrutura de dados e desenvolvimento de aplicações.</p>
+        </div>
+      </div>
+ 
+    </div>
+  </section>
+ 
+  <!-- CURSOS & CERTIFICADOS -->
+  <section class="secao">
+    <h2>CURSOS <span>&</span> CERTIFICADOS</h2>
+    <div class="cursos-grid">
+ 
+      <div class="curso-card">
+        <div class="curso-logo">
+         <img src="imagens/u_m.png" alt="Coursera" />
+          
+        </div>
+        <div class="curso-info">
+          <strong>Python for Everybody</strong>
+          <span>Coursera — Universidade de Michigan</span>
+        </div>
+      </div>
+ 
+      <div class="curso-card">
+        <div class="curso-logo">
+          <img src="imagens/pb_logo.png" alt="Petrobras" />
+        </div>
+        <div class="curso-info">
+          <strong>Business Intelligence (BI)</strong>
+          <span>Petrobras</span>
+        </div>
+      </div>
+ 
+      <div class="curso-card">
+        <div class="curso-logo">
+          <img src="imagens/c_logo.png" alt="Alura" />
+        </div>
+        <div class="curso-info">
+          <strong>Linguagem C</strong>
+          <span>Alura</span>
+        </div>
+      </div>
+ 
+      <div class="curso-card">
+        <div class="curso-logo">
+          <img src="imagens/pb_logo.png" alt="Petrobras" />
+        </div>
+        <div class="curso-info">
+          <strong>Metodologias Ágeis e SCRUM</strong>
+          <span>Petrobras</span>
+        </div>
+      </div>
+ 
+    </div>
+  </section>
+ 
+  <!-- HABILIDADES -->
+  <section class="secao cinza">
+    <h2>MINHAS <span>HABILIDADES</span></h2>
+    <div class="skills-lista">
+ 
+      <div class="skill-item">
+        <strong>Trabalho em Equipe</strong>
+        <div class="barra-fundo"><div class="barra" style="width: 90%"></div></div>
+        <span>Ponto forte — projetos acadêmicos e estágio</span>
+      </div>
+ 
+      <div class="skill-item">
+        <strong>Python</strong>
+        <div class="barra-fundo"><div class="barra" style="width: 75%"></div></div>
+        <span>Intermediário — certificado pela Universidade de Michigan</span>
+      </div>
+ 
+      <div class="skill-item">
+        <strong>Análise de Dados / BI</strong>
+        <div class="barra-fundo"><div class="barra" style="width: 65%"></div></div>
+        <span>Em desenvolvimento — curso Petrobras + prática no estágio</span>
+      </div>
+ 
+      <div class="skill-item">
+        <strong>Linguagem C</strong>
+        <div class="barra-fundo"><div class="barra" style="width: 60%"></div></div>
+        <span>Intermediário — base sólida em lógica</span>
+      </div>
+ 
+      <div class="skill-item">
+        <strong>HTML & CSS</strong>
+        <div class="barra-fundo"><div class="barra" style="width: 55%"></div></div>
+        <span>Intermediário — aplicado neste projeto</span>
+      </div>
+ 
+      <div class="skill-item">
+        <strong>Metodologias Ágeis / SCRUM</strong>
+        <div class="barra-fundo"><div class="barra" style="width: 75%"></div></div>
+        <span>Certificado pela Petrobras</span>
+      </div>
+ 
+    </div>
+  </section>
+ 
+  <footer>
+    <p>© 2025 Lucas Marques de Assis</p>
+    <a href="https://instagram.com/lucxmarques" target="_blank">@lucxmarques</a>
+  </footer>
+ 
+</body>
+</html>

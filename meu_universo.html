@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Meu Universo — Lucas Marques</title>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="estilo.css" />
+  <style>
+ 
+    /*  ABERTURA */
+    .abertura {
+      min-height: 60vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      padding: 10rem 4rem 4rem;
+    }
+ 
+    .abertura-frase {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: clamp(3rem, 7vw, 6rem);
+      letter-spacing: 3px;
+      line-height: 1.05;
+      max-width: 800px;
+    }
+ 
+    .abertura-frase .vermelho { color: var(--vermelho); }
+ 
+    .abertura-sub {
+      margin-top: 2rem;
+      font-size: 0.8rem;
+      letter-spacing: 4px;
+      text-transform: uppercase;
+      color: var(--texto-suave);
+    }
+ 
+    /* VINIL — CONTEÚDO EMPILHADO */
+    .vinil-secao {
+      padding: 2rem 4rem 5rem;
+      display: flex;
+      flex-direction: column;
+      gap: 5rem; /* Espaço entre o Lado A e Lado B */
+    }
+ 
+    .vinil-painel {
+      display: grid;
+    }
+
+    .painel-titulo {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 2rem;
+      letter-spacing: 2px;
+      margin-bottom: 2rem;
+      color: var(--branco);
+      border-bottom: 1px solid #2e2e2e;
+      padding-bottom: 1rem;
+    }
+    
+    .painel-titulo span { color: var(--vermelho); }
+ 
+    /* LADO A  */
+    #lado-a {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1px;
+      background: #1a1a1a;
+    }
+ 
+    .lado-bloco {
+      background: var(--preto);
+      padding: 3rem;
+    }
+ 
+    .lado-bloco-label {
+      font-size: 0.65rem;
+      letter-spacing: 4px;
+      text-transform: uppercase;
+      color: var(--vermelho);
+      margin-bottom: 1.5rem;
+      display: block;
+    }
+ 
+    .lado-bloco h3 {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 2.5rem;
+      letter-spacing: 2px;
+      margin-bottom: 1rem;
+      line-height: 1;
+    }
+ 
+    .lado-bloco p {
+      font-size: 0.95rem;
+      color: var(--texto-suave);
+      line-height: 1.9;
+    }
+ 
+    .lado-bloco p strong { color: var(--branco); font-weight: 500; }
+ 
+    /* Citação dentro do bloco */
+    .citacao {
+      margin-top: 2rem;
+      padding: 1.2rem;
+      background: var(--cinza);
+      border-left: 2px solid var(--vermelho);
+    }
+ 
+    .citacao p {
+      font-style: italic;
+      font-size: 0.9rem;
+      color: var(--branco) !important;
+      margin-bottom: 0.3rem;
+    }
+ 
+    .citacao span {
+      font-size: 0.7rem;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: var(--texto-suave);
+    }
+ 
+    /* LADO B  */
+    #lado-b {
+      display: grid;
+      grid-template-columns: 1fr;
+    }
+ 
+    .meta-lista {
+      display: flex;
+      flex-direction: column;
+      gap: 1px;
+      background: #1a1a1a;
+      margin-top: 0; /* Ajustado para não criar muito espaço vazio */
+    }
+ 
+    .meta-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1.5rem 2rem;
+      background: var(--preto);
+      transition: background 0.3s;
+    }
+ 
+    .meta-item:hover { background: #0f0f0f; }
+ 
+    .meta-item-esq {
+      display: flex;
+      align-items: center;
+      gap: 1.5rem;
+    }
+ 
+    .meta-icone {
+      font-size: 1.5rem;
+      min-width: 2rem;
+      text-align: center;
+    }
+ 
+    .meta-item strong {
+      display: block;
+      font-size: 0.95rem;
+      font-weight: 500;
+      margin-bottom: 0.2rem;
+    }
+ 
+    .meta-item span {
+      font-size: 0.8rem;
+      color: var(--texto-suave);
+    }
+ 
+    .meta-status {
+      font-size: 0.7rem;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: var(--vermelho);
+      white-space: nowrap;
+    }
+ 
+    /*FECHAMENTO */
+    .fechamento {
+      padding: 6rem 4rem;
+      background: var(--cinza);
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 4rem;
+    }
+ 
+    .fechamento-frase {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: clamp(2rem, 4vw, 3.5rem);
+      letter-spacing: 2px;
+      line-height: 1.1;
+      max-width: 500px;
+    }
+ 
+    .fechamento-frase span { color: var(--vermelho); }
+ 
+    .fechamento-dir {
+      text-align: right;
+      flex-shrink: 0;
+    }
+ 
+    .fechamento-dir p {
+      font-size: 0.8rem;
+      color: var(--texto-suave);
+      letter-spacing: 1px;
+      margin-bottom: 1.5rem;
+      line-height: 1.7;
+    }
+ 
+  </style>
+</head>
+<body>
+ 
+  <nav>
+    <div class="logo">L<span>.</span>MARQUES</div>
+    <ul>
+      <li><a href="index.html">Início</a></li>
+      <li><a href="sobre.html">Sobre</a></li>
+      <li><a href="meu_universo.html" class="ativo">Meu Universo</a></li>
+      <li><a href="novidades.html">Novidades</a></li>
+      <li><a href="contato.html">Contato</a></li>
+    </ul>
+  </nav>
+ 
+  <section class="abertura">
+    <h1 class="abertura-frase">
+      NÃO ME DEFINE<br>
+      UMA COISA <span class="vermelho">SÓ.</span>
+    </h1>
+    <p class="abertura-sub">Dois lados. Uma pessoa.</p>
+  </section>
+ 
+  <section class="vinil-secao">
+ 
+    <div class="vinil-painel">
+      <h2 class="painel-titulo">LADO A <span>—</span> O QUE EU CRIO</h2>
+      <div id="lado-a">
+        <div class="lado-bloco">
+          <span class="lado-bloco-label">Música</span>
+          <h3>EU PRODUZO<br>SONS.</h3>
+          <p>
+            Trap, R&B, Rap — crio beats do zero porque música é o único lugar
+            onde <strong>não existe regra</strong> que você não possa quebrar.
+            É onde eu penso diferente.
+          </p>
+          <div class="citacao">
+            <p>"I'm not a businessman, I'm a business, man."</p>
+            <span>Kanye West</span>
+          </div>
+        </div>
+        <div class="lado-bloco">
+          <span class="lado-bloco-label">Por que isso importa</span>
+          <h3>CRIATIVO<br>POR NATUREZA.</h3>
+          <p>
+            Produzir música me ensinou a <strong>ouvir padrões</strong>,
+            iterar até acertar e não ter medo de começar do zero.
+            As mesmas habilidades que uso no código, nos dados,
+            na vida. Criatividade não é dom — é treino.
+          </p>
+        </div>
+      </div>
+    </div>
+ 
+    <div class="vinil-painel">
+      <h2 class="painel-titulo">LADO B <span>—</span> O QUE EU CONSTRUO</h2>
+      <div id="lado-b">
+        <div class="lado-bloco" style="background: var(--cinza);">
+          <span class="lado-bloco-label">Tecnologia & Ambição</span>
+          <h3>EU CONSTRUO<br>COISAS.</h3>
+          <p>
+            Dados, Python, sistemas. O plano é sólido —
+            mas a cabeça já pensa além do plano.
+            <strong>Nada está fechado.</strong>
+          </p>
+        </div>
+ 
+        <div class="meta-lista">
+          <div class="meta-item">
+            <div class="meta-item-esq">
+              <div class="meta-icone">🛢️</div>
+              <div>
+                <strong>Estagiário de T.I — Petrobras</strong>
+                <span>Tecnologia aplicada em escala real</span>
+              </div>
+            </div>
+            <span class="meta-status">Em curso</span>
+          </div>
+          <div class="meta-item">
+            <div class="meta-item-esq">
+              <div class="meta-icone">📊</div>
+              <div>
+                <strong>Cientista de Dados — Petrobras</strong>
+                <span>Concurso. O objetivo de médio prazo.</span>
+              </div>
+            </div>
+            <span class="meta-status">No radar</span>
+          </div>
+          <div class="meta-item">
+            <div class="meta-item-esq">
+              <div class="meta-icone">🏢</div>
+              <div>
+                <strong>Empresa própria</strong>
+                <span>Tecnologia + criatividade + ambição</span>
+              </div>
+            </div>
+            <span class="meta-status">Em construção</span>
+          </div>
+          <div class="meta-item">
+            <div class="meta-item-esq">
+              <div class="meta-icone">🎵</div>
+              <div>
+                <strong>Lançar minha música</strong>
+                <span>O Lado A merece chegar ao mundo</span>
+              </div>
+            </div>
+            <span class="meta-status">Em breve</span>
+          </div>
+        </div>
+      </div>
+    </div>
+ 
+  </section>
+ 
+  <section class="fechamento">
+    <h2 class="fechamento-frase">
+      O JOGO AINDA<br>
+      ESTÁ NO <span>COMEÇO.</span>
+    </h2>
+    <div class="fechamento-dir">
+      <p>
+        Carioca. Estudante. Estagiário.<br>
+        Produtor. Flamenguista. Ambicioso.<br>
+        Tudo isso ao mesmo tempo.
+      </p>
+      <a href="contato.html" class="btn-vermelho">Bora conversar?</a>
+    </div>
+  </section>
+ 
+  <footer>
+    <p>© 2026 Lucas Marques de Assis</p>
+    <a href="https://instagram.com/lucxmarques" target="_blank">@lucxmarques</a>
+  </footer>
+ 
+</body>
+</html>

@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contato — Lucas Marques</title>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="estilo.css" />
+  <style>
+ 
+    .contato-grid {
+      display: flex;
+      gap: 4rem;
+      padding: 3rem 4rem 6rem;
+      align-items: flex-start;
+    }
+ 
+    /* ===== FORMULÁRIO ===== */
+    .contato-form {
+      flex: 1;
+    }
+ 
+    .contato-form h2 {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 2rem;
+      letter-spacing: 2px;
+      margin-bottom: 1.8rem;
+    }
+ 
+    .contato-form h2 span { color: var(--vermelho); }
+ 
+    .campo {
+      display: flex;
+      flex-direction: column;
+      margin-bottom: 1.2rem;
+    }
+ 
+    .campo label {
+      font-size: 0.75rem;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: var(--texto-suave);
+      margin-bottom: 0.5rem;
+    }
+ 
+    .campo input,
+    .campo textarea {
+      background: var(--cinza);
+      border: 1px solid #2e2e2e;
+      color: var(--branco);
+      font-family: 'DM Sans', sans-serif;
+      font-size: 0.95rem;
+      padding: 0.9rem 1rem;
+      outline: none;
+      transition: border-color 0.25s;
+    }
+ 
+    .campo input:focus,
+    .campo textarea:focus {
+      border-color: var(--vermelho);
+    }
+ 
+    .campo textarea {
+      resize: vertical;
+      min-height: 140px;
+    }
+ 
+    .form-btn {
+      margin-top: 0.5rem;
+    }
+ 
+    /* ===== REDES SOCIAIS ===== */
+    .contato-redes {
+      width: 280px;
+      flex-shrink: 0;
+    }
+ 
+    .contato-redes h2 {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 2rem;
+      letter-spacing: 2px;
+      margin-bottom: 1.8rem;
+    }
+ 
+    .contato-redes h2 span { color: var(--vermelho); }
+ 
+    .rede-item {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      padding: 1.2rem;
+      background: var(--cinza);
+      border: 1px solid #2e2e2e;
+      margin-bottom: 0.8rem;
+      text-decoration: none;
+      color: var(--branco);
+      transition: border-color 0.25s;
+    }
+ 
+    .rede-item:hover {
+      border-color: var(--vermelho);
+    }
+ 
+    .rede-icone {
+      font-size: 1.4rem;
+      flex-shrink: 0;
+    }
+ 
+    .rede-info strong {
+      display: block;
+      font-size: 0.9rem;
+      font-weight: 500;
+    }
+ 
+    .rede-info span {
+      font-size: 0.8rem;
+      color: var(--texto-suave);
+    }
+ 
+  </style>
+</head>
+<body>
+ 
+  <nav>
+    <div class="logo">L<span>.</span>MARQUES</div>
+    <ul>
+      <li><a href="index.html">Início</a></li>
+      <li><a href="sobre.html">Sobre</a></li>
+      <li><a href="meu_universo.html">Meu Universo</a></li>
+      <li><a href="novidades.html">Novidades</a></li>
+      <li><a href="contato.html" class="ativo">Contato</a></li>
+    </ul>
+  </nav>
+ 
+  <div class="pagina-titulo">
+    <span class="tag">Vamos conversar</span>
+    <h1>CONTATO</h1>
+  </div>
+ 
+  <div class="contato-grid">
+ 
+    <!-- FORMULÁRIO -->
+    <div class="contato-form">
+      <h2>MANDA UMA <span>MENSAGEM</span></h2>
+      <form action="#" method="post">
+ 
+        <div class="campo">
+          <label for="nome">Nome</label>
+          <input type="text" id="nome" name="nome" placeholder="Seu nome" required />
+        </div>
+ 
+        <div class="campo">
+          <label for="email">E-mail</label>
+          <input type="email" id="email" name="email" placeholder="seuemail@exemplo.com" required />
+        </div>
+ 
+        <div class="campo">
+          <label for="assunto">Assunto</label>
+          <input type="text" id="assunto" name="assunto" placeholder="Sobre o que é?" />
+        </div>
+ 
+        <div class="campo">
+          <label for="mensagem">Mensagem</label>
+          <textarea id="mensagem" name="mensagem" placeholder="Escreva aqui..." required></textarea>
+        </div>
+ 
+        <div class="form-btn">
+          <button type="submit" class="btn-vermelho">Enviar Mensagem</button>
+        </div>
+ 
+      </form>
+    </div>
+ 
+    <!-- REDES SOCIAIS -->
+    <div class="contato-redes">
+      <h2>REDES <span>SOCIAIS</span></h2>
+ 
+      <a href="https://instagram.com/lucxmarques" target="_blank" class="rede-item">
+        <div class="rede-icone">📸</div>
+        <div class="rede-info">
+          <strong>Instagram</strong>
+          <span>@lucxmarques</span>
+        </div>
+      </a>
+ 
+      <a href="https://linkedin.com/in/lucxmarques" target="_blank" class="rede-item">
+        <div class="rede-icone">💼</div>
+        <div class="rede-info">
+          <strong>LinkedIn</strong>
+          <span>/in/lucxmarques</span>
+        </div>
+      </a>
+ 
+      <a href="https://github.com/lucxmarques" target="_blank" class="rede-item">
+        <div class="rede-icone">🐙</div>
+        <div class="rede-info">
+          <strong>GitHub</strong>
+          <span>/lucxmarques</span>
+        </div>
+      </a>
+ 
+      <a href="mailto:lucas@email.com" class="rede-item">
+        <div class="rede-icone">✉️</div>
+        <div class="rede-info">
+          <strong>E-mail</strong>
+          <span>lucas@email.com</span>
+        </div>
+      </a>
+ 
+    </div>
+ 
+  </div>
+ 
+  <footer>
+    <p>© 2026 Lucas Marques de Assis</p>
+    <a href="https://instagram.com/lucxmarques" target="_blank">@lucxmarques</a>
+  </footer>
+ 
+</body>
+</html>

@@ -1,0 +1,234 @@
+/* ===== RESET & VARIÁVEIS ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+ 
+:root {
+  --preto: #0a0a0a;
+  --branco: #f5f5f0;
+  --vermelho: #e8001d;
+  --cinza: #1a1a1a;
+  --texto-suave: #888;
+}
+ 
+body {
+  background-color: var(--preto);
+  color: var(--branco);
+  font-family: 'DM Sans', sans-serif;
+  font-weight: 300;
+  line-height: 1.6;
+}
+ 
+a {
+  text-decoration: none;
+  color: inherit;
+}
+ 
+/* ===== NAVBAR ===== */
+nav {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  z-index: 100;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.2rem 4rem;
+  background: rgba(10, 10, 10, 0.9);
+  border-bottom: 1px solid #1f1f1f;
+}
+ 
+.logo {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 1.6rem;
+  letter-spacing: 2px;
+}
+ 
+.logo span { color: var(--vermelho); }
+ 
+nav ul {
+  display: flex;
+  gap: 2rem;
+  list-style: none;
+}
+ 
+nav ul a {
+  font-size: 0.8rem;
+  font-weight: 500;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--texto-suave);
+  transition: color 0.3s;
+}
+ 
+nav ul a:hover,
+nav ul a.ativo {
+  color: var(--vermelho);
+}
+ 
+/* ===== BOTÕES ===== */
+.btn-vermelho,
+.btn-borda {
+  display: inline-block;
+  padding: 0.8rem 1.8rem;
+  font-size: 0.8rem;
+  font-weight: 500;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  transition: all 0.3s;
+}
+ 
+.btn-vermelho {
+  background: var(--vermelho);
+  color: var(--branco);
+}
+ 
+.btn-vermelho:hover {
+  background: #ff001f;
+}
+ 
+.btn-borda {
+  border: 1px solid #444;
+  color: var(--texto-suave);
+}
+ 
+.btn-borda:hover {
+  border-color: var(--branco);
+  color: var(--branco);
+}
+ 
+/* ===== HERO ===== */
+.hero {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8rem 4rem 4rem;
+  gap: 4rem;
+}
+ 
+.tag {
+  font-size: 0.75rem;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  color: var(--vermelho);
+  margin-bottom: 1rem;
+}
+ 
+.hero-texto h1 {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 7rem;
+  line-height: 0.9;
+  letter-spacing: 2px;
+  margin-bottom: 1.5rem;
+}
+ 
+.hero-texto h1 span { color: var(--vermelho); }
+ 
+.descricao {
+  color: var(--texto-suave);
+  max-width: 420px;
+  margin-bottom: 2rem;
+  font-size: 1rem;
+}
+ 
+.descricao strong { color: var(--branco); font-weight: 500; }
+ 
+.botoes {
+  display: flex;
+  gap: 1rem;
+}
+ 
+.foto-placeholder {
+  width: 300px;
+  height: 300px;
+  border-radius: 50%;
+  background: var(--cinza);
+  border: 2px solid #2e2e2e;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--texto-suave);
+  font-size: 0.85rem;
+}
+ 
+
+.foto-placeholder img {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+}
+ 
+/* ===== CARDS DE INTERESSES ===== */
+.interesses {
+  display: flex;
+  gap: 1.5rem;
+  padding: 4rem;
+  background: var(--cinza);
+}
+ 
+.card {
+  flex: 1;
+  background: var(--preto);
+  padding: 2rem;
+  border: 1px solid #2e2e2e;
+  transition: border-color 0.3s;
+  text-align: center;
+}
+ 
+.card:hover { border-color: var(--vermelho); }
+ 
+.card span { font-size: 2rem; display: block; margin-bottom: 0.8rem; }
+.card strong { display: block; font-size: 1rem; margin-bottom: 0.4rem; }
+.card p { color: var(--texto-suave); font-size: 0.85rem; }
+ 
+/* ===== SOBRE RESUMO ===== */
+.sobre-resumo {
+  padding: 6rem 4rem;
+  max-width: 700px;
+  margin: 0 auto;
+  text-align: center;
+}
+ 
+.sobre-resumo h2 {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 3rem;
+  letter-spacing: 2px;
+  margin-bottom: 1.5rem;
+}
+ 
+.sobre-resumo p {
+  color: var(--texto-suave);
+  font-size: 1rem;
+  margin-bottom: 2rem;
+  line-height: 1.9;
+}
+ 
+/* ===== FOOTER ===== */
+footer {
+  border-top: 1px solid #1a1a1a;
+  padding: 2rem 4rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.8rem;
+  color: var(--texto-suave);
+}
+ 
+footer a:hover { color: var(--vermelho); }
+ 
+/* ===== PÁGINAS INTERNAS (título de seção) ===== */
+.pagina-titulo {
+  padding: 10rem 4rem 4rem;
+  text-align: center;
+}
+ 
+.pagina-titulo .tag { display: block; margin-bottom: 0.5rem; }
+ 
+.pagina-titulo h1 {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 5rem;
+  letter-spacing: 3px;
+}
